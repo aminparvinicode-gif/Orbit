@@ -1,0 +1,566 @@
+سلام هوش مصنوعی حالت چطوره من در حال حاضر 
+html css taiwind 
+js در حد متوسط
+git github
+django در حد متوسط 
+postgresql 
+رو بلدم 
+حالا میخوام با اینا یه پروژه تمرینی برای یادگیری کامل تر پستگرس جی اس و به خصوص جنگو باهم بزنیم که تو استاد من باشی در اصل و این پروژه هم واقعی باشه
+
+این پروژه یک بخش صفحه یادداشت ها داره و در هر یادداشت میشه حداکثر تا 10 هزار حرف داخلش نوشت همراه با امکاناتی
+ همچون حذف اضافه ادیت های داخلی یادداشت و ذخیره همه انیمیشن های بسیار جذاب و حرفه ای قابیلت نصب  سایت 
+
+و بخش بعدی پروژه یک to do list  و
+هست با امکانات خوب و حتی افکت های صدا و حتی لیست ارزو یا لیست اهداف بلند مدت روزانه ماهانه هفتگی و تکرار و حتی نوتیفیکیشن یادآوری
+
+
+یو آی مدرن با زبان انگلیسی و بسیار جذاب 
+با تم فضایی و تم ساده و تم برنامه نویسی و تم دارک هرکدوم از اینها جدا هستن و بعضیاشون با اشتراک هستن
+
+سایت کاملا رسپانسیو 
+کاملا افلاین
+
+و بخش نشان دهنده تقویم هرروز بعد از باز شدن لپ تاپ قط برای کاربران اشتراک  مثال : هم روز هم ماه هم سال و شنبه یا دوشنبه بودن 
+
+صفحه گزارش هفتگی از تعداد یادداشت ها تعدا د تسسک های انجام شده
+
+
+
+دقت کن که میخوام یادبگیرم نه اینکه کپی بکنم میخوام سایت زدن با کل این مهارت هارو یادبگیرم من حالا پرداخت ها در جنگو هم بلد نیستم
+
+حتما دقیق اموزش بده بهم 
+
+
+چیزایی که من از جنگو بلدم : 
+
+
+| # | عنوان |
+|---|---|
+| ۱۱۰ | Django چیست؟ |پایان یافته ✅
+| ۱۱۱ | Virtual Environment و pip |پایان یافته ✅
+| ۱۱۲ | ساخت اولین Django Project |پایان یافته ✅
+| ۱۱۳ | ساختار Project |
+| ۱۱۴ | ساخت App |پایان یافته ✅
+| ۱۱۵ | View |پایان یافته ✅
+| ۱۱۶ | URL Dispatcher |پایان یافته ✅
+| ۱۱۷ | Templates |✅
+| ۱۱۸ | Template Variables |✅
+| ۱۱۹ | Template Tags |✅
+| ۱۲۰ | Template Inheritance |✅
+| ۱۲۱ | Include و Partial |✅
+| ۱۲۲ | Static Files |✅
+| ۱۲۳ | Media Files |✅
+| ۱۲۴ | Models |✅
+| ۱۲۵ | Model Fields |✅
+| ۱۲۶ | Migrations |✅
+| ۱۲۷ | PostgreSQL + Django |✅
+| ۱۲۸ | Environment Configuration |✅
+| ۱۲۹ | Django Admin |✅
+| ۱۳۰ | Admin Customization |✅
+| ۱۳۱ | ForeignKey |✅
+| ۱۳۲ | OneToOne |✅
+| ۱۳۳ | ManyToMany |✅
+| ۱۳۴ | QuerySet و Lazy Evaluation |✅
+| ۱۳۵ | `filter` / `exclude` / Lookups |✅
+| ۱۳۶ | `get` / `create` / `get_or_creat✅
+| ۱۳۷ | Update / Delete / Bulk Operation✅
+
+| ۱۳۸ | `values` / `values_list` / `distinct` |✅
+| ۱۳۹ | Q Objects |✅
+| ۱۴۰ | F Expressions |✅
+| ۱۴۱ | Function-Based Views |✅
+| ۱۴۲ | POST Requests |✅
+| ۱۴۳ | Authentication و Sessions |✅
+| ۱۴۴ | CSRF |✅
+| ۱۴۵ | Forms |✅
+| ۱۴۶ | ModelForm |✅
+| ۱۴۷ | Validation |✅
+| ۱۴۸ | Error Handling |✅
+| ۱۴۹ | Registration |✅
+| ۱۵۰ | Custom User Model |✅
+| ۱۵۱ | Permissions |✅
+| ۱۵۲ | Authorization | back back back back
+| ۱۵۳ | Messages Framework |✅
+| ۱۵۴ | Pagination |✅
+| ۱۵۵ | Search |✅
+| ۱۵۶ | Slug |✅
+| ۱۵۷ | Class-Based Views |✅
+
+
+| # | عنوان |
+|---|---|
+| ۱۷۵ | تحلیل Requirements |✅
+| ۱۷۶ | User Stories و Feature Planning |✅
+| ۱۷۷ | Architecture |✅
+| ۱۷۸ | ERD و Database Design |✅
+| ۱۷۹ | Project Setup |✅
+| ۱۸۰ | Models |✅
+| ۱۸۱ | Relationships |✅
+| ۱۸۲ | Admin |✅
+| ۱۸۳ | Home Page |✅
+| ۱۸۴ | Article Listing |✅
+| ۱۸۵ | Article Detail و Slug |✅
+| ۱۸۶ | Categories |✅
+| ۱۸۷ | Tags |✅
+| ۱۸۸ | Search |ناتمام
+| ۱۸۹ | Authentication |✅
+| ۱۹۰ | User Profile |✅
+| ۱۹۱ | Comments |✅
+
+
+api هم بلد نیستم اصلا
+
+
+و بخش اشتراک و پرداخت ر حتما  از صفر بهم اموزش بده قیمت اشتراک کلا 10 هزار تومن هست 
+و به همه پلن ها دسترسی پیدا میکنه کاربر 
+
+امنیت هم مهم هست 
+
+و حتی احراز هویت و ورود و یا ثبت نام 
+
+
+خلاصه بگم یعنی هم ثبت نام اولیه باشه هم ورود کاربر  
+
+
+
+و حتی کاربر بتونه عکس پروفایلشو بزاره هرچند قرار نیست شبکه اجتماعی باشه ولی خب 
+
+
+و حتما از گیت و گیت هاب استفاده کن              الان فقط سرفصل رو بده شروع نکن
+
+
+
+
+
+
+
+
+
+
+سلام! 😎🚀
+
+اول از همه بگم ایده‌ای که مطرح کردی خیلی خوبه؛ چون این پروژه فقط یک سایت یادداشت‌برداری یا To-Do List نیست. در واقع قراره یک **اپلیکیشن واقعی مدیریت زندگی، یادداشت‌ها، اهداف و بهره‌وری شخصی (Personal Productivity App)** بسازیم.
+
+و من کاملاً متوجه شدم که هدفت چیه:
+
+تو نمی‌خوای یک پروژه آماده تحویل بگیری و کدهاش رو کپی کنی. می‌خوای در طول ساخت این پروژه، واقعاً یاد بگیری چطور یک محصول نرم‌افزاری حرفه‌ای طراحی، پیاده‌سازی، امن‌سازی و توسعه داده می‌شه.
+
+بنابراین قرار نیست فقط کدنویسی کنیم؛ من نقش استاد و راهنمای فنی پروژه رو دارم.
+
+فعلاً هم طبق درخواستت **فقط سرفصل‌ها رو ارائه می‌کنم و هیچ درسی رو شروع نمی‌کنم.**
+
+# **🚀 پروژه: Orbit — Personal Productivity Platform**
+
+[AI Personal Assistant | Automate Your Life with KeepClaw](https://images.openai.com/static-rsc-4/564qR-Bu24GbMZjG7_tzlzeQOrOoaeiE4LvFa1A91Tq9LrAtZ30SMgIoephmykKGmC36GNTNYMDc7UuALYwFCoTVCanGhrYkzElyKYhKXTMa3RiUYHCIlXjnKPphkyQ1_GVLhnVJJFuMG2BX7nALr3544K3dxk2NlEPxPbNd3hs?purpose=inline)
+
+[Note app | desktop & mobile 🤙 by Bahruz on Dribbble](https://images.openai.com/static-rsc-4/4CpwWv5K_wTXWSSHwbdmyp0s4RZ9vqePBzdfQN8rXUzRocG2oAVOPF4dNlJdPn80KhyYcShti7ZJ31VKwc3QEUYjN5uChzB_p867fM7UlcEhIXVsinAPYMv9wbgzheEVBw-8h96BmlYov3gkTBdnRkX5YfOcw8CoiGj29wxihHE?purpose=inline)
+
+[Minot – AI-Driven Task Management Platform by Outcrowd  on Dribbble](https://images.openai.com/static-rsc-4/J7YmbFE7yXjcDHAnUiJBCXqfh8Bo2afIG4D4XWcbwc4ab7Y2CZSnooz9fRbIzEqwglJL9Ny_RWk2cy4zxNnQs2d_PzW9fnP8Ma2wY2xCW9nxm1HWYsDlnYMoZ76bDTEaQWIPTqmkj5vuKljxvBDjAo_PcNi4_krY2ayJTCPiTaE?purpose=inline)
+
+20
+
+
+
+پروژه آموزشی و واقعی
+
+Full-Stack
+
+PWA + Offline
+
+
+
+هدف ما ساخت یک محصول با امکانات زیر است:
+
+| بخش            | امکانات                                           |
+| -------------- | ------------------------------------------------- |
+| Notes          | یادداشت‌برداری حرفه‌ای، ویرایش، حذف، ذخیره خودکار |
+| To-Do          | مدیریت وظایف و اولویت‌بندی                        |
+| Goals          | اهداف روزانه، هفتگی، ماهانه و بلندمدت             |
+| Calendar       | تقویم، تاریخ و یادآوری                            |
+| Analytics      | گزارش هفتگی و ماهانه                              |
+| Themes         | چهار تم مستقل                                     |
+| Subscription   | سیستم اشتراک و پرداخت                             |
+| Authentication | ثبت‌نام، ورود و مدیریت حساب                       |
+| Profile        | تصویر پروفایل و اطلاعات کاربر                     |
+| Offline        | استفاده آفلاین و همگام‌سازی اطلاعات               |
+| PWA            | نصب روی دسکتاپ و موبایل                           |
+| Notifications  | اعلان و یادآوری                                   |
+| Sound Effects  | افکت‌های صوتی تعاملی                              |
+
+# **۱. تکنولوژی‌های پروژه**
+
+قرار نیست تکنولوژی جدید و غیرضروری وارد پروژه کنیم.
+
+**Frontend**
+
+[Créer un superbe site web, avec html css et javascript, à bas prix](https://images.openai.com/static-rsc-4/kdBSI7oEobt7pziL1p3qRhHc3kqs6UfoLZ-kyypAEpbNpZqpVGqLX4sKcHDq0JqYtZk78JD7h_3xZD6dSWluIDMvAIF4I2RlFPu6g_td3SoOzlHG9Q6yc1hb2f2svq6X9A_YfB9Vg_uOe7QIATZntfT3nB6Z25B2sQ_NAP23RTI?purpose=inline)
+
+- HTML5
+- CSS3
+- JavaScript
+- Tailwind CSS
+
+**Backend**
+
+[The Django Framework: An Overview - DEV Community](https://images.openai.com/static-rsc-4/sJGq4klnTjW-pDrj9CQcN8Ignu-yh68H4TpEeP0DuhPLi9qfrZmoLRSfe036_9kqbZ-jUMWV5JS3yisu-tEH-AKBJPJh0L4hlCRsXv3yrwmjCukED6_T_DjX7m5uQ3Tuz5GnacB7PBVN69RLY3wqYT3ileUbRA-1B1Hjeq-Imxg?purpose=inline)
+
+- Django
+- Django REST Framework
+- REST API
+- Python
+
+**Database**
+
+[How PostgreSQL Works: Internal Architecture Explained](https://images.openai.com/static-rsc-4/gh2R037Hx0BJ5gRW9qETuzky_u4UOv5UCLBONIusuo1GouwNkPbyB0WbavKwnqY0zLivk5cMUEp4S8rI9MMyK5OVT-m86hHwI0-UfVg-gnjs7B34TQm25CH5ffH9D52RwSwyWKGINNKtjhO56EUV4N6BydioWOaoYymgz5voD-Q?purpose=inline)
+
+- PostgreSQL
+- Database Design
+- Indexing
+- Transactions
+- Query Optimization
+
+**Tools & Deployment**
+
+[How to Build and Deploy a Simple Notes App with React, Django, Docker, and Nginx. | by Chintamani Tare | Medium](https://images.openai.com/static-rsc-4/E63u7Pc1KjOGpdhJRogFGPQEy6vgZIVxYUZKtjdE1EjHUBoTQsrX_6YRP7gd3cSgxw5chWykymNwCmYIHhLmGSKO060bYH0s5_1pBKpLCUDFFjgPjkv8rFHVwq4tlRuSlgDd_lgxaVdGwTuedwR303TMMom-XWZspuBMSc3Xfz4?purpose=inline)
+
+- Git و GitHub
+- Docker
+- Nginx
+- Deployment
+- PWA
+
+**نکته:** از React استفاده نمی‌کنیم. فرانت‌اند را با JavaScript واقعی، DOM، Fetch API و معماری ماژولار می‌سازیم.
+
+# **۲. سرفصل کامل دوره پروژه‌محور**
+
+من این پروژه را به ۱۶ فاز تقسیم می‌کنم.
+
+# **نقشه راه Orbit**
+
+برنامه پیشنهادی آموزشی
+
+۷۲ جلسه
+
+**فاز ۱ — تحلیل و معماری پروژه**
+
+جلسات ۱ تا ۴
+
+1. تحلیل کامل نیازمندی‌های پروژه
+2. User Stories و Use Cases
+3. طراحی معماری Frontend و Backend
+4. طراحی ساختار پوشه‌ها و Git Workflow
+
+**فاز ۲ — طراحی دیتابیس PostgreSQL**
+
+جلسات ۵ تا ۱۰
+
+5\. طراحی ERD\
+6\. طراحی جدول Users و Profiles\
+7\. طراحی جدول Notes و Categories\
+8\. طراحی جدول Tasks و Goals\
+9\. طراحی روابط و Constraints\
+10\. Indexing و بهینه‌سازی Queryها
+
+**فاز ۳ — راه‌اندازی حرفه‌ای Django**
+
+جلسات ۱۱ تا ۱۴
+
+11\. ساخت پروژه و تنظیمات حرفه‌ای\
+12\. ساخت Appهای پروژه\
+13\. اتصال PostgreSQL و مدیریت Environment\
+14\. معماری Service Layer و جداسازی Business Logic
+
+**فاز ۴ — احراز هویت و مدیریت کاربران**
+
+جلسات ۱۵ تا ۲۰
+
+15\. سیستم Registration\
+16\. سیستم Login و Logout\
+17\. Authentication و Authorization\
+18\. Password Hashing و Password Reset\
+19\. مدیریت Session و امنیت حساب\
+20\. پروفایل کاربر و آپلود تصویر
+
+**فاز ۵ — یادگیری API از صفر**
+
+جلسات ۲۱ تا ۲۶
+
+21\. API چیست و چرا به آن نیاز داریم؟\
+22\. HTTP Methods و Status Codes\
+23\. JSON و Request و Response\
+24\. Django REST Framework\
+25\. Serializers و Validation\
+26\. API Authentication و Permissions
+
+**فاز ۶ — سیستم یادداشت‌ها (Notes)**
+
+جلسات ۲۷ تا ۳۲
+
+27\. طراحی مدل Note\
+28\. ایجاد و ذخیره یادداشت\
+29\. ویرایش و حذف یادداشت\
+30\. ذخیره خودکار (Auto Save)\
+31\. محدودیت ۱۰ هزار کاراکتر و شمارنده متن\
+32\. جست‌وجو، دسته‌بندی، مرتب‌سازی و بازیابی یادداشت‌ها
+
+**فاز ۷ — سیستم مدیریت وظایف (To-Do)**
+
+جلسات ۳۳ تا ۳۸
+
+33\. طراحی مدل Task\
+34\. ایجاد، ویرایش و حذف وظایف\
+35\. اولویت‌بندی و وضعیت وظایف\
+36\. دسته‌بندی و فیلتر وظایف\
+37\. وظایف تکرارشونده\
+38\. مدیریت Deadline و Reminder
+
+**فاز ۸ — سیستم اهداف (Goals)**
+
+جلسات ۳۹ تا ۴۲
+
+39\. طراحی سیستم اهداف\
+40\. اهداف روزانه، هفتگی و ماهانه\
+41\. اهداف بلندمدت و لیست آرزوها\
+42\. پیشرفت اهداف و درصد تکمیل
+
+**فاز ۹ — تقویم و اعلان‌ها**
+
+جلسات ۴۳ تا ۴۷
+
+43\. طراحی تقویم تعاملی\
+44\. مدیریت تاریخ و روزهای هفته\
+45\. سیستم یادآوری و زمان‌بندی\
+46\. Web Notifications و مجوز اعلان\
+47\. افکت‌های صوتی و تنظیمات اعلان
+
+**فاز ۱۰ — طراحی رابط کاربری حرفه‌ای**
+
+جلسات ۴۸ تا ۵۳
+
+48\. طراحی Dashboard\
+49\. طراحی رابط Notes\
+50\. طراحی رابط To-Do و Goals\
+51\. طراحی چهار تم مستقل\
+52\. انیمیشن‌ها و Micro-interactions\
+53\. Responsive Design و تجربه موبایل
+
+**فاز ۱۱ — JavaScript پیشرفته در پروژه**
+
+جلسات ۵۴ تا ۵۷
+
+54\. DOM Architecture و Event Delegation\
+55\. JavaScript Modules و مدیریت State\
+56\. Async/Await و Fetch API\
+57\. Error Handling و مدیریت ارتباط با Backend
+
+**فاز ۱۲ — سیستم آفلاین و PWA**
+
+جلسات ۵۸ تا ۶۲
+
+58\. PWA و Web App Manifest\
+59\. Service Worker\
+60\. Cache و مدیریت فایل‌های آفلاین\
+61\. IndexedDB و ذخیره اطلاعات محلی\
+62\. Offline Sync و حل تعارض اطلاعات
+
+**فاز ۱۳ — سیستم اشتراک و پرداخت**
+
+جلسات ۶۳ تا ۶۶
+
+63\. طراحی سیستم Subscription\
+64\. اتصال به درگاه پرداخت از صفر\
+65\. Payment Verification و Webhook\
+66\. مدیریت اشتراک، انقضا و دسترسی‌ها
+
+**فاز ۱۴ — گزارش‌گیری و Analytics**
+
+جلسات ۶۷ تا ۶۸
+
+67\. طراحی گزارش هفتگی و ماهانه\
+68\. آمار یادداشت‌ها، وظایف و اهداف
+
+**فاز ۱۵ — امنیت و تست**
+
+جلسات ۶۹ تا ۷۰
+
+69\. امنیت Django، API، CSRF، XSS، SQL Injection و مدیریت Secrets\
+70\. تست Backend، API، Permissions و سناریوهای امنیتی
+
+**فاز ۱۶ — انتشار و استقرار**
+
+جلسات ۷۱ تا ۷۲
+
+71\. Docker، Nginx، Gunicorn و Deployment\
+72\. Backup، Logging، Monitoring و انتشار نسخه نهایی
+
+# **۳. جزئیات امکانات خاص پروژه**
+
+چند مورد از درخواست‌هایت نیاز به طراحی فنی دقیق‌تری دارند.
+
+## **سیستم یادداشت‌برداری**
+
+[Writeup - Clean Notes Web App for Focused Writing & Organization by Aftab Ahmad on Dribbble](https://images.openai.com/static-rsc-4/nAs0TszwpokM5TauU8WmX-BflVjoT3cGdpblcxL_PTpTaHLBQpyiIR2qEKLJlxG7AQO5Rkseic7qK6_rAs3cL1vr_w9bPwVsP-OM2sqxAc2DjP_BVulM-MjUn_Hvngq-v9eCinbHO3uahCcgP4A4ETWc6bbahRt66uC5RWBK4Ok?purpose=inline)
+
+[Writer - Local-First Markdown Editor](https://images.openai.com/static-rsc-4/t3rELx5oyAyFnZ367KdcJq611d8yFxLvoLxu7PsBGqEIZOkujPtZFuOAUPaz_4-sE0goOZ_d1JEhjBYRGpo3u32cp5oSWlBf7szRjpyY8QPkaMN3Thm6OMzCGLC5YORP7WNHz_TfJMrI25WgDRV_9ZCWKLzjAI_kP5oIgSTsU_A?purpose=inline)
+
+[Sticky Notes designs, themes, templates and downloadable graphic elements on Dribbble](https://images.openai.com/static-rsc-4/Tz5LtIuqF61rvlZ5TBBfjUQAKpDWVLN-bLZ-SXFzk8PbqjYWzpH9QMi6lYUI_R_zJeF_yH7-6ZjWTwP0e2FhAM8TOm5njvHD3G3JODA9otzb-qHa7_cE0u1dnNa1xRXzsY_F0En06dX2zpJG-T23_x05fELBFXT2m2UL0dwpRaM?purpose=inline)
+
+16
+
+- حداکثر ۱۰ هزار کاراکتر برای هر یادداشت
+- ذخیره خودکار
+- ویرایش و حذف
+- دسته‌بندی
+- جست‌وجو
+- نمایش تاریخ ایجاد و آخرین ویرایش
+- ذخیره امن اطلاعات
+- پشتیبانی از کار آفلاین
+
+## **سیستم To-Do و Goals**
+
+[UrTask – Smart Task & Project Management Dashboard UI :: Behance](https://images.openai.com/static-rsc-4/8zZTjrRum5MFKzqMAuqLbDGGCLdr6yYeIm5uKQx3we9MhCJLqmQJgCGAc2H8FA8yO-6St96DAxlUL8cNsHBfAgxlJbOZksNbrP1F7kCm0K8fUoXdlwpFbOqgEhCeWunXv_nvwL3dcdLf64EU4I4c6VTFxi5udn87NxcJcfuWM_o?purpose=inline)
+
+[Mind Anchor — Best Productivity App for Mac | Goals, Habits & Finance](https://images.openai.com/static-rsc-4/2pvSEi4h5W26teMjsntmyzWaFI0pHlp5BolkugtDZFWyk0aLsu6ZV9S_tLCyofOZO3ayY3doDyTvTBqSLi_qKCQzhI-U7ROCDGE0T6GYUuyxbDIhIZhAW3nPQ_5qj1ph66w2lFthLxob2BapxKMBS7yXWV7jI_nNZi2GYikL51w?purpose=inline)
+
+[Habit Tracker Dashboard — UX/UI Concept by Anzhelika on Dribbble](https://images.openai.com/static-rsc-4/-LkXZQIoyyKefYtkaoBwkqI4NfJ9bJkohlfGQs5ZWcHalFc8cWw78Rm-IFkN5_AvAxJkdGT7_rWtxb1Tn6B95M37aWQsCfDm-bBH92Sj7U1HbjmKhHHQ1RJtzCq5ZP4RC45ga7qVY2-BVC9P4OCbzZR3Fx87CqXH10FmEsjzUuw?purpose=inline)
+
+16
+
+- وظایف روزانه و هفتگی
+- وظایف تکرارشونده
+- اولویت‌بندی
+- تاریخ سررسید
+- یادآوری
+- اهداف بلندمدت
+- لیست آرزوها
+- درصد پیشرفت
+- افکت صوتی هنگام تکمیل وظیفه
+
+## **چهار تم مستقل**
+
+[Dashboard Design – Sci-Fi Space Exploration Interface by dem1slop on Dribbble](https://images.openai.com/static-rsc-4/9baPP_reUCFQBaVkT72mgCepr6rVp_ebK0EWohC7qgWyLGutfRiMWhTtwie1LZZ7A2fS_ifh2xmUax6JnmULpZNYvD0tPMP70qxgCS_01I9M64ljR8-v7VSCq_H4XL2JgG52ixobeALJlz3TqAo6wiPASN1OyTyQe7fYxDQz8E4?purpose=inline)
+
+**Space Theme**
+
+فضایی و کهکشانی
+
+[Good morning. I worked on this dashboard design for a productivity planner. Let me know what you think. | Iwalola Atitebi](https://images.openai.com/static-rsc-4/GNm6hAaHaIh9fp6tewvj2nU6OAnlNzMw-6r0zEQanITmvBAjZdPsUeo9I_KCOoE_N46FBntsO8gcqSdhCsOa0c9tzy5O7wbaJv3rIIdqGi1hqXcNlVRsfvUUFyXTUH9OnQ8iW4njKCC_d9t2AAvZ_U_7P9SaDPdc-ajutfxYDA8?purpose=inline)
+
+**Minimal Theme**
+
+ساده و مینیمال
+
+[Elipsee - Code Editor Dashboard (Syntax Highlight) by Luffi Surachman for SLAB Design Studio on Dribbble](https://images.openai.com/static-rsc-4/GTLadhKEBeYA91wFyVFnl42OY_MDs91nxWQuLVItaokCw7pEkyAUvDVAa_VZvE0DncX7dAISfIXgLOxZo2fmN-tNffjIArBWyw8Nh4UebCnX31VZnZKF5ZmLYwLQx6xzyjZXkFj777aI9Nl5ZwjOKv-G2_wdFMhPZos4vkafx7w?purpose=inline)
+
+**Developer Theme**
+
+برنامه‌نویسی
+
+[Project Management Dashboard | Web Design by Artspire on Dribbble](https://images.openai.com/static-rsc-4/UZ9fygmtupUg0lC-KxaA2XO5s4V_oZuQgj_QBd7Ti3dJvRpFWe-fBs7VwKaxiVBU5MDT6W5KCNFEz4pGzxoBS5cxIHyxNBXRmmVEhbWemcEIIYIvLcc6zQSODwFIpulza2zMBW7DDxkS0PFAJ4DBr9mxjJdN35FUDihET4C4OBo?purpose=inline)
+
+**Dark Theme**
+
+تاریک و حرفه‌ای
+
+هر تم طراحی و هویت بصری مستقل خودش را دارد.
+
+## **سیستم اشتراک**
+
+طبق توضیحت، یک اشتراک ۱۰ هزار تومانی در نظر می‌گیریم که دسترسی کامل به تمام تم‌ها و امکانات پریمیوم می‌دهد.
+
+- پلن رایگان
+- پلن Premium
+- پرداخت ۱۰ هزار تومان
+- ثبت تراکنش
+- تأیید پرداخت سمت سرور
+- مدیریت تاریخ انقضا
+- تمدید اشتراک
+- جلوگیری از دسترسی غیرمجاز به امکانات Premium
+
+## **تقویم و آفلاین**
+
+[GitHub - devcode90/Dynamic-Island-for-Windows: ## Dynamic Island for Windows - Mod Submission  A fluid, highly responsive desktop pill overlay inspired by iPhone's Dynamic Island. Built using native Windows APIs and hardware-accelerated Direct2D rendering for a 60 FPS experience with minimal system footprint. · GitHub](https://images.openai.com/static-rsc-4/xXEJxlEhIyWETHaFnxwpjx3UBG5DZ58-4Ze-wrIZ1ZSGdGGfnHj1VQltQkXYxjykM3V9lgoVgJPVZlT4lIdS0oOB604OOFp3uZzQu4sS1Cxe6275RWxNtQAjjQ2RCOPc9EqNWo-98QW2_at2YYdpeUBzpZXzg2NyKnsyGkCjLFM?purpose=inline)
+
+[github.com](https://github.com/devcode90/Dynamic-Island-for-Windows?utm_source=chatgpt.com)
+
+یک نکته فنی مهم:
+
+قرار است اپلیکیشن تا حد ممکن آفلاین باشد؛ اما ثبت‌نام، ورود اولیه، پرداخت و همگام‌سازی با سرور به اینترنت نیاز دارند.
+
+اطلاعات یادداشت‌ها و وظایف را با IndexedDB در دستگاه ذخیره می‌کنیم و هنگام اتصال مجدد اینترنت با Django و PostgreSQL همگام می‌کنیم.
+
+برای نمایش تقویم بعد از روشن شدن لپ‌تاپ نیز یک قابلیت مخصوص کاربران Premium طراحی می‌کنیم. برای اجرای خودکار آن بعد از ورود به ویندوز، علاوه بر نصب PWA باید تنظیمات Startup سیستم‌عامل را هم انجام دهیم.
+
+# **۴. روش تدریس من در این پروژه**
+
+این قسمت خیلی مهم است.
+
+قرار نیست جلسات را با حجم زیادی از کد پر کنم.
+
+هر جلسه دقیقاً این ساختار را خواهد داشت:
+
+1. **آموزش مفهوم**
+
+   ابتدا مفهوم را از پایه توضیح می‌دهم.
+2. **مثال واقعی**
+
+   مثلاً اگر ForeignKey یاد می‌گیریم، آن را در ارتباط بین User و Note پیاده‌سازی می‌کنیم.
+3. **کدنویسی همراه من**
+
+   خودت کد را می‌نویسی و من مرحله‌به‌مرحله راهنمایی می‌کنم.
+4. **تمرین مستقل**
+
+   بخشی را خودت انجام می‌دهی تا مطمئن شویم مفهوم را یاد گرفته‌ای.
+5. **بررسی و رفع خطا**
+
+   کدها و خطاها را بررسی می‌کنیم و دلیل هر مشکل را یاد می‌گیری.
+6. **Git و GitHub**
+
+   در نقاط مناسب Commit می‌زنیم و تغییرات را در GitHub ثبت می‌کنیم.
+
+**قانون اصلی:** هیچ بخش مهمی را صرفاً با کپی‌کردن جلو نمی‌بریم. حتی اگر یک قابلیت ساده باشد، باید بفهمی پشت صحنه چه اتفاقی می‌افتد.
+
+# **۵. چند تصمیم فنی مهم قبل از شروع**
+
+این موارد را از ابتدا در معماری رعایت می‌کنیم:
+
+1. منطق اصلی برنامه در Django و Service Layer قرار می‌گیرد، نه داخل Viewهای شلوغ.
+2. PostgreSQL پایگاه داده اصلی و مرجع اطلاعات کاربران خواهد بود.
+3. اطلاعات آفلاین در IndexedDB ذخیره می‌شوند.
+4. برای API از Django REST Framework استفاده می‌کنیم.
+5. احراز هویت و کنترل دسترسی در Backend انجام می‌شود، نه فقط JavaScript.
+6. پرداخت باید با تأیید واقعی درگاه و بررسی سمت سرور ثبت شود.
+7. برای پرداخت ایرانی، درگاه را بعداً با توجه به دسترسی و شرایط واقعی انتخاب می‌کنیم.
+8. هر قابلیت را با Git مدیریت می‌کنیم.
+
+# **۶. نتیجه نهایی پروژه**
+
+[Finova – Smart Productivity Dashboard UI by Rafeul Haque Rafe on Dribbble](https://images.openai.com/static-rsc-4/kub_vXhAYZD1lri0tAsIG-7netNzTBqn53GYS1HWxb1IJbuc4bHTT7jn6va8lk5sCC5fxaSiLJZAi5QcmQoEZ7JVBtDlaIIu_qNtVg8V0tjLmi4NmQXwS_K8AfklNGS-_hDtzo48C4QfmmN_NlDo6BLEru5xjUU0dvwSwqJzaIA?purpose=inline)
+
+[Install Lunatask: Tasks, Habits, Journal & Notes on Linux | Snap Store](https://images.openai.com/static-rsc-4/SWtmMQH10Gg11U1ZaFW7XYEhqHa29VbelpXWQS_hdsI_kRFiQlxdYkzPF-Td371SQ4PgdpZcwk2cxB3aHn51MWlvCF4jXw0fMeXFxcnGVSrkhRcT9q6wIGn4PlFMuv6fD3QvdejvfR9d9qxeqfE5gWcrZrcv11n6I2y8Wuapl4o?purpose=inline)
+
+[Productivity Dashboard Design - UI UX Design :: Behance](https://images.openai.com/static-rsc-4/uJNgkmxeQ4QSwH3SSoTZT4viYCi1E0JXP4xfNZDxXLWvIIAeb-Ir5H4IYAn-vj4jGkjyvni0KgzJ12cNMwlutq5VPvDu_W8-vjx_aMxHduZmizHBt9Es_oJHlYV2mVsEH4pOffsGgDKwbh-l__jvKqX-ov2mpXHUjVoBgv4RJ1M?purpose=inline)
+
+17
+
+در پایان باید یک محصول داشته باشیم که:
+
+- کاربران بتوانند ثبت‌نام و وارد حساب خود شوند.
+- یادداشت‌های شخصی ایجاد و مدیریت کنند.
+- وظایف و اهدافشان را پیگیری کنند.
+- گزارش عملکرد دریافت کنند. 
+- از چهار تم مختلف استفاده کنند.
+- اشتراک خریداری کنند.
+- اپلیکیشن را نصب کنند.
+- بدون اینترنت به اطلاعات ذخیره‌شده دسترسی داشته باشند.
+- بعد از اتصال اینترنت، اطلاعاتشان همگام‌سازی شود.
+
+**و مهم‌تر از همه:** در پایان این پروژه باید بتوانی از صفر یک پروژه Full-Stack مشابه را خودت طراحی و پیاده‌سازی کنی.
+
+یک نکته آخر: ۷۲ جلسه، برنامه پیشنهادی اولیه است و قرار نیست برای رسیدن به عدد مشخصی عجله کنیم. اگر یک مفهوم را خوب یاد نگرفته باشی، تمرین بیشتری برایش انجام می‌دهیم.
+
+**فعلاً هیچ جلسه‌ای شروع نمی‌کنیم.** این نقشه راه، برنامه آموزشی پروژه Orbit ما خواهد بود. 🚀
+
+
+
+همیشه در هر چت جدید کل این متن رو برات میفرستم که یادت بمونه 
