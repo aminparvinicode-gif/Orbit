@@ -1,1 +1,25 @@
 nothing.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Enviroment Variables
+.env
+
+# Django
+staticfiles/
+media/
+
+# Allow example enviroment file
+!.env.example
+
+# IDE
+.vscode/
+.idea/
